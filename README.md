@@ -1,6 +1,6 @@
 # Exercice TypeScript : Gestion de Flotte Spatiale
 
-Bienvenue dans ce 3ème exercice sur TypeScript. Votre objectif est de transformer un code JavaScript existant en un code TypeScript robuste en utilisant vos connaissances sur les classes.
+Votre objectif est de transformer un code JavaScript existant en un code TypeScript robuste en utilisant vos connaissances sur les classes.
 
 ## Objectifs Pédagogiques
 
@@ -8,7 +8,7 @@ Bienvenue dans ce 3ème exercice sur TypeScript. Votre objectif est de transform
 - Utiliser `readonly` pour protéger les données immuables.
 - Définir des types pour les constructeurs et les méthodes.
 - Manipuler des héritages de classes.
-- Utiliser des types utilitaires simples comme `Partial` ou des unions si nécessaire.
+- Utiliser des unions si nécessaire.
 
 ## Contexte
 
